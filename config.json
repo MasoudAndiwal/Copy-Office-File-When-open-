@@ -1,0 +1,15 @@
+{
+  "backup_directory": "C:/WordBackups",
+  "log_directory": "C:/BackupMonitor",
+  "target_extensions": [
+    ".doc", ".docx", ".docm", ".dotx", ".dotm", ".dot",
+    ".xls", ".xlsx", ".xlsm", ".xltx", ".xltm", ".xlsb", ".xlt", ".xlam", ".xla", ".xlw",
+    ".ppt", ".pptx", ".pptm", ".potx", ".potm", ".pot", ".ppam", ".ppa", ".pps", ".ppsx", ".ppsm",
+    ".pdf", ".pdfa", ".pdfx"
+  ],
+  "max_retry_attempts": 3,
+  "retry_delay_seconds": 2,
+  "event_debounce_seconds": 2,
+  "print_poll_interval_seconds": 2,
+  "max_log_size_mb": 10
+}

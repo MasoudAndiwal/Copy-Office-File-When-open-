@@ -1,0 +1,18 @@
+{
+    "backup_directory": "C:/Users/Public/Documents/WordBackups",
+    "log_directory": "C:/Users/Public/Documents/BackupMonitor",
+    "monitored_paths": [
+        "~/Desktop",
+        "~/Documents", 
+        "~/Downloads"
+    ],
+    "target_extensions": [
+        ".doc", ".docx", ".docm", ".dotx", ".dotm",
+        ".xls", ".xlsx", ".xlsm", ".xltx", ".xltm", ".xlsb",
+        ".ppt", ".pptx", ".pptm", ".potx", ".potm",
+        ".pdf"
+    ],
+    "max_retry_attempts": 5,
+    "retry_delay_seconds": 3,
+    "event_debounce_seconds": 2
+}
